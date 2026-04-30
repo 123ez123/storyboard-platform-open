@@ -1,0 +1,26 @@
+{
+  "id": "shot_1777535703080911",
+  "project_id": "12312-1777535672240",
+  "description": "奢华病房心率平直",
+  "shot_type": "medium",
+  "prompt": "Medium shot of a luxurious hospital room, patient in bed with tubes, heart monitor showing flat line, woman's finger tracing the screen, 3D animation style, Pixar-like, sterile cold atmosphere",
+  "negative_prompt": "blurry, low quality, watermark, text overlay, flat 2D, sketch",
+  "current_version": 1,
+  "approved_version": 0,
+  "versions": [
+    {
+      "version": 1,
+      "filename": "v1.png",
+      "generated_at": "2026-04-30T07:59:10.817Z",
+      "model": "plato_ai",
+      "seed": 0,
+      "source": "generated",
+      "width": 1024,
+      "height": 576,
+      "steps": 0
+    }
+  ],
+  "notes": "",
+  "created_at": "2026-04-30T07:55:03.080Z",
+  "updated_at": "2026-04-30T07:59:10.817Z"
+}

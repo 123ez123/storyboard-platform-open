@@ -1,0 +1,26 @@
+{
+  "id": "shot_1777535703040115",
+  "project_id": "12312-1777535672240",
+  "description": "泥头车逼近轿车",
+  "shot_type": "wide",
+  "prompt": "Wide shot of a red dump truck speeding on a winding mountain road in heavy rain, splashing water, approaching a car from behind, dramatic stormy sky, 3D animation style, Pixar-like, dynamic motion, intense mood",
+  "negative_prompt": "blurry, low quality, watermark, text overlay, flat 2D, sketch",
+  "current_version": 1,
+  "approved_version": 0,
+  "versions": [
+    {
+      "version": 1,
+      "filename": "v1.png",
+      "generated_at": "2026-04-30T07:56:34.443Z",
+      "model": "plato_ai",
+      "seed": 0,
+      "source": "generated",
+      "width": 1024,
+      "height": 576,
+      "steps": 0
+    }
+  ],
+  "notes": "",
+  "created_at": "2026-04-30T07:55:03.040Z",
+  "updated_at": "2026-04-30T07:56:34.443Z"
+}

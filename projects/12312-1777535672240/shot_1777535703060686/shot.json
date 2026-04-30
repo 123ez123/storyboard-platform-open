@@ -1,0 +1,26 @@
+{
+  "id": "shot_1777535703060686",
+  "project_id": "12312-1777535672240",
+  "description": "轿车急转轮胎爆炸",
+  "shot_type": "close",
+  "prompt": "Close-up of a car's right rear tire exploding, sparks and rubber flying, rain pouring, car swerving sharply, 3D animation style, Pixar-like, high action, dramatic lighting",
+  "negative_prompt": "blurry, low quality, watermark, text overlay, flat 2D, sketch",
+  "current_version": 1,
+  "approved_version": 0,
+  "versions": [
+    {
+      "version": 1,
+      "filename": "v1.png",
+      "generated_at": "2026-04-30T07:56:59.168Z",
+      "model": "plato_ai",
+      "seed": 0,
+      "source": "generated",
+      "width": 1024,
+      "height": 576,
+      "steps": 0
+    }
+  ],
+  "notes": "",
+  "created_at": "2026-04-30T07:55:03.060Z",
+  "updated_at": "2026-04-30T07:56:59.168Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "shot_1777535703034627",
+  "project_id": "12312-1777535672240",
+  "description": "暴雨盘山公路轿车内",
+  "shot_type": "medium",
+  "prompt": "A dark, rainy mountain road, inside a car, dashboard with red brake failure warning light flashing, driver's hands gripping steering wheel tightly, sweat on forehead, rearview mirror shows a red dump truck approaching fast in heavy rain, 3D animation style, Pixar-like, tense atmosphere, cinematic lighting",
+  "negative_prompt": "blurry, low quality, watermark, text overlay, flat 2D, sketch",
+  "current_version": 4,
+  "approved_version": 2,
+  "versions": [
+    {
+      "version": 1,
+      "filename": "v1.png",
+      "generated_at": "2026-04-30T07:56:12.739Z",
+      "model": "plato_ai",
+      "seed": 0,
+      "source": "generated",
+      "width": 1024,
+      "height": 576,
+      "steps": 0
+    },
+    {
+      "version": 2,
+      "filename": "v2.png",
+      "generated_at": "2026-04-30T08:21:57.649Z",
+      "model": "uploaded",
+      "seed": null,
+      "source": "uploaded"
+    },
+    {
+      "version": 3,
+      "filename": "v3.png",
+      "generated_at": "2026-04-30T08:40:50.949Z",
+      "model": "plato_ai",
+      "seed": 0,
+      "source": "generated",
+      "width": 1024,
+      "height": 576,
+      "steps": 0
+    },
+    {
+      "version": 4,
+      "filename": "v4.png",
+      "generated_at": "2026-04-30T09:06:43.356Z",
+      "model": "plato_ai",
+      "seed": 0,
+      "source": "generated",
+      "width": 1024,
+      "height": 1024,
+      "steps": 0
+    }
+  ],
+  "notes": "",
+  "created_at": "2026-04-30T07:55:03.034Z",
+  "updated_at": "2026-04-30T09:06:43.356Z"
+}

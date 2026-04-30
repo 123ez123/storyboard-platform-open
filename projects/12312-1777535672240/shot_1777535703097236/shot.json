@@ -1,0 +1,26 @@
+{
+  "id": "shot_1777535703097236",
+  "project_id": "12312-1777535672240",
+  "description": "赵旭柳如烟惊恐看窗外",
+  "shot_type": "medium",
+  "prompt": "Medium shot of a man and woman in hospital room, faces pale with fear, staring at the sky portal through window, 3D animation style, Pixar-like, shock and disbelief",
+  "negative_prompt": "blurry, low quality, watermark, text overlay, flat 2D, sketch",
+  "current_version": 1,
+  "approved_version": 0,
+  "versions": [
+    {
+      "version": 1,
+      "filename": "v1.png",
+      "generated_at": "2026-04-30T08:00:43.344Z",
+      "model": "plato_ai",
+      "seed": 0,
+      "source": "generated",
+      "width": 1024,
+      "height": 576,
+      "steps": 0
+    }
+  ],
+  "notes": "",
+  "created_at": "2026-04-30T07:55:03.097Z",
+  "updated_at": "2026-04-30T08:00:43.344Z"
+}
