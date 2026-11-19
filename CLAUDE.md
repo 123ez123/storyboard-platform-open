@@ -29,13 +29,13 @@ cd ../frontend && npm install
 
 ### 2. 检查环境配置
 
-确认 `backend/.env` 文件存在且配置正确：
+先检查 `backend/.env` 是否存在，不要把文件内容打印到终端或贴到聊天里：
 
 ```bash
-cat backend/.env
+test -f backend/.env && echo "backend/.env exists"
 ```
 
-`.env` 应包含以下内容（如果文件不存在，根据下方模板创建）：
+如果文件不存在，可用下方模板创建 `backend/.env`。只在本机填入实际密钥，不要提交 `.env` 或把密钥写进仓库文档：
 
 ```env
 PORT=3001
@@ -43,12 +43,12 @@ PROJECTS_DIR=f:/claude/0430/projects
 
 # DeepSeek（剧本解析）
 LLM_BASE_URL=https://api.deepseek.com/v1
-LLM_API_KEY=YOUR_LLM_API_KEY
+LLM_API_KEY=
 LLM_MODEL=deepseek-chat
 
 # 柏拉图AI（图片生成）
 IMAGE_MODEL=plato_ai
-PLATO_AI_API_KEY=YOUR_PLATO_AI_API_KEY
+PLATO_AI_API_KEY=
 PLATO_AI_MODEL=nano-banana-pro
 ```
 
